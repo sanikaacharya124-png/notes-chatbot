@@ -24,5 +24,5 @@ A chatbot that answers questions from your PDF notes. It uses RAG (Retrieval-Aug
 - Broad questions may get incomplete answers
 
 ## Future improvements
-- Show which part of the notes each answer came from
+- The app shows the notes used, with page numbers
 - Support multiple PDFs
